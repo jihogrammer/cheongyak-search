@@ -1,0 +1,35 @@
+:root { color-scheme: light dark; --border: #8884; --accent: #2563eb; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 960px; padding: 16px; font-family: system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif; line-height: 1.5; }
+h1 { margin: 8px 0 0; font-size: 1.6rem; }
+.sub { margin: 4px 0 12px; opacity: .75; }
+.banner { background: #f59e0b33; border: 1px solid #f59e0b; border-radius: 8px; padding: 8px 12px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.filters input, .filters select { padding: 8px; border: 1px solid var(--border); border-radius: 8px; font: inherit; background: transparent; color: inherit; }
+.filters #q { flex: 1 1 220px; }
+.filters label { display: flex; gap: 4px; align-items: center; font-size: .9rem; }
+.filters label input { width: 72px; }
+.count { opacity: .75; font-size: .9rem; }
+.card { border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
+.card-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.card h2 { margin: 0; font-size: 1.1rem; }
+.badge { font-size: .78rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); }
+.badge.open { background: #16a34a; color: #fff; border-color: transparent; }
+.badge.soon { background: var(--accent); color: #fff; border-color: transparent; }
+.badge.closed { opacity: .55; }
+.dday { font-weight: 700; color: #dc2626; }
+.meta-line { opacity: .8; font-size: .92rem; margin: 4px 0; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: .92rem; }
+th, td { border-bottom: 1px solid var(--border); padding: 6px 8px; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+details { margin-top: 8px; }
+summary { cursor: pointer; color: var(--accent); }
+.schedule { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 4px 16px; font-size: .92rem; margin: 8px 0; }
+.schedule dt { opacity: .7; } .schedule dd { margin: 0; font-weight: 600; }
+.empty { text-align: center; opacity: .7; padding: 32px 0; }
+footer { margin-top: 32px; font-size: .85rem; opacity: .75; }
+@media (max-width: 560px) {
+  .filters label { flex: 1 1 100%; }
+  .filters label input { flex: 1; }
+  table { font-size: .85rem; }
+}
