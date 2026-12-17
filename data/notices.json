@@ -1,0 +1,602 @@
+{
+  "sample": true,
+  "generatedAt": "2026-12-17T00:00:00+09:00",
+  "source": "샘플 데이터 (실제 공고 아님)",
+  "notices": [
+    {
+      "id": "SAMPLE001",
+      "kind": "apt",
+      "kindLabel": "APT",
+      "name": "한강뷰 자이 샘플",
+      "region": "서울",
+      "address": "서울특별시 마포구 샘플로 1",
+      "totalUnits": 842,
+      "announceDate": "2026-12-10",
+      "specialDate": "2026-12-21",
+      "rank1Date": "2026-12-22",
+      "rank2Date": "2026-12-23",
+      "receptionStart": "2026-12-21",
+      "receptionEnd": "2026-12-23",
+      "winnerDate": "2027-01-02",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202809",
+      "builder": "샘플건설",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "60A",
+          "area": 59.9,
+          "generalUnits": 210,
+          "specialUnits": 90,
+          "totalUnits": 300,
+          "topPrice": 152000
+        },
+        {
+          "type": "85A",
+          "area": 84.9,
+          "generalUnits": 380,
+          "specialUnits": 162,
+          "totalUnits": 542,
+          "topPrice": 198000
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE002",
+      "kind": "apt",
+      "kindLabel": "APT",
+      "name": "판교 테크노밸리 샘플힐",
+      "region": "경기",
+      "address": "경기도 성남시 분당구 샘플대로 2",
+      "totalUnits": 512,
+      "announceDate": "2026-12-05",
+      "specialDate": "2026-12-15",
+      "rank1Date": "2026-12-16",
+      "rank2Date": "2026-12-17",
+      "receptionStart": "2026-12-15",
+      "receptionEnd": "2026-12-17",
+      "winnerDate": "2026-12-24",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202807",
+      "builder": "샘플산업",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "75A",
+          "area": 74.8,
+          "generalUnits": 180,
+          "specialUnits": 72,
+          "totalUnits": 252,
+          "topPrice": 131000
+        },
+        {
+          "type": "99A",
+          "area": 99.2,
+          "generalUnits": 260,
+          "specialUnits": 0,
+          "totalUnits": 260,
+          "topPrice": 169000
+        }
+      ],
+      "competition": [
+        {
+          "type": "75A",
+          "rank": 1,
+          "residence": "해당지역",
+          "applicants": 3240,
+          "rate": "18.0:1"
+        },
+        {
+          "type": "99A",
+          "rank": 1,
+          "residence": "해당지역",
+          "applicants": 2080,
+          "rate": "8.0:1"
+        }
+      ],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE003",
+      "kind": "remainder",
+      "kindLabel": "무순위/잔여세대",
+      "name": "송도 센트럴 샘플타워",
+      "region": "인천",
+      "address": "인천광역시 연수구 샘플로 3",
+      "totalUnits": 36,
+      "announceDate": "2026-12-14",
+      "specialDate": null,
+      "rank1Date": null,
+      "rank2Date": null,
+      "receptionStart": "2026-12-18",
+      "receptionEnd": "2026-12-18",
+      "winnerDate": "2026-12-23",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202701",
+      "builder": "샘플개발",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "85A",
+          "area": 84.7,
+          "generalUnits": 36,
+          "specialUnits": 0,
+          "totalUnits": 36,
+          "topPrice": 96500
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE004",
+      "kind": "officetel",
+      "kindLabel": "오피스텔/도시형/민간임대",
+      "name": "강남 역세권 샘플 오피스텔",
+      "region": "서울",
+      "address": "서울특별시 강남구 샘플로 4",
+      "totalUnits": 220,
+      "announceDate": "2026-12-12",
+      "specialDate": null,
+      "rank1Date": null,
+      "rank2Date": null,
+      "receptionStart": "2026-12-16",
+      "receptionEnd": "2026-12-19",
+      "winnerDate": "2026-12-26",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202712",
+      "builder": "샘플자산",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "30A",
+          "area": 29.8,
+          "generalUnits": 140,
+          "specialUnits": 0,
+          "totalUnits": 140,
+          "topPrice": 68500
+        },
+        {
+          "type": "45A",
+          "area": 44.5,
+          "generalUnits": 80,
+          "specialUnits": 0,
+          "totalUnits": 80,
+          "topPrice": 92000
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE005",
+      "kind": "apt",
+      "kindLabel": "APT",
+      "name": "해운대 마린 샘플시티",
+      "region": "부산",
+      "address": "부산광역시 해운대구 샘플해변로 5",
+      "totalUnits": 1034,
+      "announceDate": "2026-12-01",
+      "specialDate": "2026-12-08",
+      "rank1Date": "2026-12-09",
+      "rank2Date": "2026-12-10",
+      "receptionStart": "2026-12-08",
+      "receptionEnd": "2026-12-10",
+      "winnerDate": "2026-12-17",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202810",
+      "builder": "샘플건설",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "60A",
+          "area": 59.8,
+          "generalUnits": 420,
+          "specialUnits": 180,
+          "totalUnits": 600,
+          "topPrice": 72400
+        },
+        {
+          "type": "85A",
+          "area": 84.9,
+          "generalUnits": 434,
+          "specialUnits": 0,
+          "totalUnits": 434,
+          "topPrice": 98800
+        }
+      ],
+      "competition": [],
+      "winningScores": [
+        {
+          "type": "60A",
+          "residence": "해당지역",
+          "lowest": 52,
+          "highest": 71,
+          "average": 61.4
+        }
+      ]
+    },
+    {
+      "id": "SAMPLE006",
+      "kind": "rental",
+      "kindLabel": "공공지원민간임대",
+      "name": "수원 광교 샘플 임대주택",
+      "region": "경기",
+      "address": "경기도 수원시 영통구 샘플로 6",
+      "totalUnits": 450,
+      "announceDate": "2026-12-09",
+      "specialDate": null,
+      "rank1Date": null,
+      "rank2Date": null,
+      "receptionStart": "2026-12-22",
+      "receptionEnd": "2026-12-24",
+      "winnerDate": "2027-01-06",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202706",
+      "builder": "샘플리츠",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "50A",
+          "area": 49.9,
+          "generalUnits": 200,
+          "specialUnits": 50,
+          "totalUnits": 250,
+          "topPrice": 31000
+        },
+        {
+          "type": "75A",
+          "area": 74.9,
+          "generalUnits": 200,
+          "specialUnits": 0,
+          "totalUnits": 200,
+          "topPrice": 46000
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE007",
+      "kind": "apt",
+      "kindLabel": "APT",
+      "name": "대전 도안 샘플파크",
+      "region": "대전",
+      "address": "대전광역시 유성구 샘플로 7",
+      "totalUnits": 678,
+      "announceDate": "2026-12-15",
+      "specialDate": "2026-12-28",
+      "rank1Date": "2026-12-29",
+      "rank2Date": "2026-12-30",
+      "receptionStart": "2026-12-28",
+      "receptionEnd": "2026-12-30",
+      "winnerDate": "2027-01-08",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202903",
+      "builder": "샘플산업",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "75A",
+          "area": 74.9,
+          "generalUnits": 300,
+          "specialUnits": 98,
+          "totalUnits": 398,
+          "topPrice": 58300
+        },
+        {
+          "type": "85A",
+          "area": 84.9,
+          "generalUnits": 280,
+          "specialUnits": 0,
+          "totalUnits": 280,
+          "topPrice": 64900
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE008",
+      "kind": "optional",
+      "kindLabel": "임의공급",
+      "name": "제주 오션 샘플레지던스",
+      "region": "제주",
+      "address": "제주특별자치도 제주시 샘플로 8",
+      "totalUnits": 98,
+      "announceDate": "2026-12-03",
+      "specialDate": null,
+      "rank1Date": null,
+      "rank2Date": null,
+      "receptionStart": "2026-12-05",
+      "receptionEnd": "2027-01-29",
+      "winnerDate": "2027-02-05",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202612",
+      "builder": "샘플개발",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "60A",
+          "area": 59.5,
+          "generalUnits": 58,
+          "specialUnits": 0,
+          "totalUnits": 58,
+          "topPrice": 49800
+        },
+        {
+          "type": "85A",
+          "area": 84.5,
+          "generalUnits": 40,
+          "specialUnits": 0,
+          "totalUnits": 40,
+          "topPrice": 71200
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE009",
+      "kind": "apt",
+      "kindLabel": "APT",
+      "name": "광주 첨단 샘플그린",
+      "region": "광주",
+      "address": "광주광역시 광산구 샘플로 9",
+      "totalUnits": 390,
+      "announceDate": "2026-11-24",
+      "specialDate": "2026-12-01",
+      "rank1Date": "2026-12-02",
+      "rank2Date": "2026-12-03",
+      "receptionStart": "2026-12-01",
+      "receptionEnd": "2026-12-03",
+      "winnerDate": "2026-12-10",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202806",
+      "builder": "샘플건설",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "60A",
+          "area": 59.9,
+          "generalUnits": 170,
+          "specialUnits": 60,
+          "totalUnits": 230,
+          "topPrice": 41200
+        },
+        {
+          "type": "75A",
+          "area": 74.9,
+          "generalUnits": 160,
+          "specialUnits": 0,
+          "totalUnits": 160,
+          "topPrice": 49800
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE010",
+      "kind": "officetel",
+      "kindLabel": "오피스텔/도시형/민간임대",
+      "name": "대구 동성로 샘플 스테이",
+      "region": "대구",
+      "address": "대구광역시 중구 샘플로 10",
+      "totalUnits": 156,
+      "announceDate": "2026-12-16",
+      "specialDate": null,
+      "rank1Date": null,
+      "rank2Date": null,
+      "receptionStart": "2026-12-29",
+      "receptionEnd": "2026-12-31",
+      "winnerDate": "2027-01-07",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202711",
+      "builder": "샘플자산",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "25A",
+          "area": 24.9,
+          "generalUnits": 96,
+          "specialUnits": 0,
+          "totalUnits": 96,
+          "topPrice": 28900
+        },
+        {
+          "type": "40A",
+          "area": 39.8,
+          "generalUnits": 60,
+          "specialUnits": 0,
+          "totalUnits": 60,
+          "topPrice": 42500
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE011",
+      "kind": "remainder",
+      "kindLabel": "무순위/잔여세대",
+      "name": "세종 행정중심 샘플타운",
+      "region": "세종",
+      "address": "세종특별자치시 샘플로 11",
+      "totalUnits": 12,
+      "announceDate": "2026-12-16",
+      "specialDate": null,
+      "rank1Date": null,
+      "rank2Date": null,
+      "receptionStart": "2026-12-17",
+      "receptionEnd": "2026-12-17",
+      "winnerDate": "2026-12-22",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202603",
+      "builder": "샘플산업",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "85A",
+          "area": 84.9,
+          "generalUnits": 12,
+          "specialUnits": 0,
+          "totalUnits": 12,
+          "topPrice": 58900
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE012",
+      "kind": "apt",
+      "kindLabel": "APT",
+      "name": "울산 태화강 샘플리버",
+      "region": "울산",
+      "address": "울산광역시 중구 샘플로 12",
+      "totalUnits": 724,
+      "announceDate": "2026-12-08",
+      "specialDate": "2026-12-18",
+      "rank1Date": "2026-12-19",
+      "rank2Date": "2026-12-22",
+      "receptionStart": "2026-12-18",
+      "receptionEnd": "2026-12-22",
+      "winnerDate": "2026-12-30",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202808",
+      "builder": "샘플건설",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "75A",
+          "area": 74.8,
+          "generalUnits": 320,
+          "specialUnits": 104,
+          "totalUnits": 424,
+          "topPrice": 52600
+        },
+        {
+          "type": "85A",
+          "area": 84.9,
+          "generalUnits": 300,
+          "specialUnits": 0,
+          "totalUnits": 300,
+          "topPrice": 59400
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE013",
+      "kind": "rental",
+      "kindLabel": "공공지원민간임대",
+      "name": "서울 마곡 샘플 청년주택",
+      "region": "서울",
+      "address": "서울특별시 강서구 샘플로 13",
+      "totalUnits": 280,
+      "announceDate": "2026-12-11",
+      "specialDate": null,
+      "rank1Date": null,
+      "rank2Date": null,
+      "receptionStart": "2026-12-17",
+      "receptionEnd": "2026-12-21",
+      "winnerDate": "2026-12-29",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202705",
+      "builder": "샘플리츠",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "40A",
+          "area": 39.9,
+          "generalUnits": 160,
+          "specialUnits": 40,
+          "totalUnits": 200,
+          "topPrice": 42000
+        },
+        {
+          "type": "60A",
+          "area": 59.9,
+          "generalUnits": 80,
+          "specialUnits": 0,
+          "totalUnits": 80,
+          "topPrice": 61000
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    },
+    {
+      "id": "SAMPLE014",
+      "kind": "apt",
+      "kindLabel": "APT",
+      "name": "춘천 호수 샘플힐스테이트",
+      "region": "강원",
+      "address": "강원특별자치도 춘천시 샘플로 14",
+      "totalUnits": 455,
+      "announceDate": "2026-12-17",
+      "specialDate": "2027-01-04",
+      "rank1Date": "2027-01-05",
+      "rank2Date": "2027-01-06",
+      "receptionStart": "2027-01-04",
+      "receptionEnd": "2027-01-06",
+      "winnerDate": "2027-01-13",
+      "contractStart": null,
+      "contractEnd": null,
+      "moveIn": "202904",
+      "builder": "샘플개발",
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/",
+      "houseTypes": [
+        {
+          "type": "75A",
+          "area": 74.9,
+          "generalUnits": 210,
+          "specialUnits": 65,
+          "totalUnits": 275,
+          "topPrice": 38700
+        },
+        {
+          "type": "85A",
+          "area": 84.9,
+          "generalUnits": 180,
+          "specialUnits": 0,
+          "totalUnits": 180,
+          "topPrice": 43900
+        }
+      ],
+      "competition": [],
+      "winningScores": []
+    }
+  ]
+}
