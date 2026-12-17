@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청약 검색 — 분양 공고 한눈에</title>
+<meta name="description" content="청약홈 분양 공고를 지역, 유형, 접수 상태, 면적, 분양가로 검색합니다.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>청약 검색</h1>
+  <p class="sub">청약홈 분양 공고를 마감 임박순으로. <span id="meta"></span></p>
+  <p id="sample-banner" class="banner" hidden>지금 보이는 데이터는 샘플입니다. 실제 공고가 아니에요.</p>
+</header>
+
+<section class="filters" aria-label="검색 조건">
+  <input id="q" type="search" placeholder="단지명, 주소, 시공사 검색" aria-label="검색어">
+  <select id="region" aria-label="지역"><option value="">전체 지역</option></select>
+  <select id="kind" aria-label="공고 유형"><option value="">전체 유형</option></select>
+  <select id="status" aria-label="접수 상태">
+    <option value="">전체 상태</option>
+    <option>접수중</option><option>예정</option><option>마감</option>
+  </select>
+  <label>면적 ㎡
+    <input id="area-min" type="number" min="0" placeholder="최소"> ~
+    <input id="area-max" type="number" min="0" placeholder="최대">
+  </label>
+  <label>분양가 억
+    <input id="price-min" type="number" min="0" step="0.5" placeholder="최소"> ~
+    <input id="price-max" type="number" min="0" step="0.5" placeholder="최대">
+  </label>
+</section>
+
+<p id="count" class="count" role="status"></p>
+<main id="list"></main>
+<p id="empty" class="empty" hidden>조건에 맞는 공고가 없습니다.</p>
+
+<footer>
+  <p>데이터 출처: 공공데이터포털 한국부동산원 청약홈 분양정보 조회 서비스.
+  일정과 자격은 반드시 <a href="https://www.applyhome.co.kr/" rel="noopener">청약홈</a> 원본 공고로 확인하세요.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
